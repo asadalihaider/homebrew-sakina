@@ -1,6 +1,6 @@
 cask "sakina" do
-  version "0.1.4"
-  sha256 "361a7a4cbd6c22a4f90ea989bc313fccc4e009d195b9308727c83cf6661aac50"
+  version "0.1.5"
+  sha256 "aadb400f73aa00a0144b05b2040abea17d571229d41e265e62021b7ac52e14d5"
 
   url "https://github.com/asadalihaider/pray-with-sakina/releases/download/v#{version}/Sakina.zip"
   name "Sakina"
